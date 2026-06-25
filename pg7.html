@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FeedbackHub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    background:linear-gradient(
+    -45deg,
+    #4f46e5,
+    #7c3aed,
+    #ec4899,
+    #06b6d4
+    );
+    background-size:400% 400%;
+    animation:gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Floating Shapes */
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+}
+
+.circle1{
+    width:250px;
+    height:250px;
+    top:80px;
+    left:-50px;
+}
+
+.circle2{
+    width:180px;
+    height:180px;
+    bottom:80px;
+    right:50px;
+}
+
+.circle3{
+    width:100px;
+    height:100px;
+    top:200px;
+    right:300px;
+}
+
+/* Navbar */
+
+nav{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 40px;
+
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.2);
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    margin-left:30px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ffd700;
+}
+
+/* Hero Section */
+
+.hero{
+    height:85vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:4rem;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#ffd700;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:35px;
+    opacity:.9;
+}
+
+/* Buttons */
+
+.btn-group{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.btn{
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.primary{
+    background:white;
+    color:#4f46e5;
+}
+
+.primary:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(255,255,255,.4);
+}
+
+.secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.secondary:hover{
+    background:white;
+    color:#4f46e5;
+}
+
+/* Stats */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:180px;
+    padding:25px;
+
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+    color:white;
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    font-size:2rem;
+}
+
+.card p{
+    margin-top:10px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.7rem;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+.btn-group{
+    flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+<div class="circle circle3"></div>
+
+<nav>
+    <div class="logo">💬 FeedbackHub</div>
+
+    <div class="nav-links">
+        <a href="login.html">Login</a>
+        <a href="submit-feedback.html">Feedback</a>
+        <a href="feedback-list.html">Reviews</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Transform Feedback Into
+            <span>Better Experiences</span>
+        </h1>
+
+        <p>
+            Collect, manage, analyze and improve user experiences
+            through our modern feedback platform.
+            Every opinion matters and helps build better services.
+        </p>
+
+        <div class="btn-group">
+            <a href="submit-feedback.html" class="btn primary">
+                🚀 Give Feedback
+            </a>
+
+            <a href="login.html" class="btn secondary">
+                🔐 Get Started
+            </a>
+        </div>
+
+        <div class="stats">
+
+            <div class="card">
+                <h2>500+</h2>
+                <p>Feedbacks</p>
+            </div>
+
+            <div class="card">
+                <h2>4.9★</h2>
+                <p>Average Rating</p>
+            </div>
+
+            <div class="card">
+                <h2>120+</h2>
+                <p>Active Users</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
